@@ -1,0 +1,23 @@
+{% extends 'main/layoute.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h3 class="fw-bold text-danger"> Проект Go_Djan</h3>
+    <p class="lead">Главная страница сайта</p>
+</div>
+
+<div class="card shadow-sm p-4 mb-4">
+    <h4> Учебный Django-проект, демонстрирующий:
+    </h4>
+        <ul>
+            <li>работу с кастомной моделью пользователя,
+            <li>базовые CRUD-операции для фильмов,
+            <li>отображение новостей,
+            <li>систему шаблонов с Bootstrap-оформлением,
+            <li>защиту страниц для авторизованных пользователей.
+        </ul>
+</div>
+
+{% endblock %}

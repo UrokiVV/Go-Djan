@@ -1,0 +1,20 @@
+{% extends 'main/layoute.html' %}
+{% block title %}Профиль{% endblock %}
+{% block content %}
+<div class="container">
+  <h2>Профиль</h2>
+  <p><b>Имя:</b> {{ user.first_name }}</p>
+  <p><b>Фамилия:</b> {{ user.last_name }}</p>
+  <p><b>Email:</b> {{ user.email }}</p>
+  <p><b>Телефон:</b> {{ user.phone_number }}</p>
+  <a href="{% url 'edit_profile' %}" class="btn btn-warning">Редактировать</a>
+
+  <form method="post" action="{% url 'logout' %}" style="display:inline;">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-secondary">
+      Выход
+    </button>
+  </form>
+
+</div>
+{% endblock %}

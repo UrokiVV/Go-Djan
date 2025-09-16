@@ -1,0 +1,23 @@
+{% extends 'main/layoute.html' %}
+
+{% block title %}Фильмы{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h3 class="fw-bold text-danger"> Фильмы проекта Go_Djan</h3>
+</div>
+
+<div class="card shadow-lg border-0 p-4">
+        {% for film in films %}
+    	<div>
+    		<h4> {{ film.name }} </h4>
+    		<p> {{ film.description }} </p>
+    		<p> {{ film.year }} </p>
+    		<p> {{ film.comment }} </p>
+    		<!-- h6> {{ new.pub_date|date:"d.m.Y" }}  {{ new.pub_date|date:"H:i" }}
+                -- {{ new.pub_user }} </h6 -->
+    	</div>
+    	{% endfor %}
+
+</div>
+{% endblock %}
